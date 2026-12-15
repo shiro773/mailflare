@@ -1,0 +1,12 @@
+{
+	"plugins": {
+		"app-booking": "1.0.0",
+		"app-calendar": "1.0.0",
+		"app-contacts": "1.0.0",
+		"app-drive": "1.0.0",
+		"app-email": "1.0.0",
+		"db-d1": "1.0.0",
+		"email-cloudflare": "1.0.0",
+		"storage-r2": "1.0.0"
+	}
+}
