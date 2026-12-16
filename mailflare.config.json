@@ -7,11 +7,6 @@
 		"app-email": "1.0.0",
 		"db-d1": "1.0.0",
 		"email-cloudflare": "1.0.0",
-		"email-imap": "1.0.0",
-		"email-resend": "1.0.0",
-		"email-ses": "1.0.0",
-		"email-smtp": "1.0.0",
-		"email-tracking": "1.0.1",
 		"storage-r2": "1.0.0"
 	}
 }
